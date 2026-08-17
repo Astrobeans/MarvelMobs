@@ -17,12 +17,14 @@
             "damage_type": "null",
             "damage": 5,
             "max_distance": 60,
-            "speed": 0.5,
+
             "set_on_fire_seconds": 0,
             "cause_fire": true,
             "smelt_blocks": false,
             "commands_on_block_hit": [
-                "summon tnt"
+                "summon fireball ~ ~1 ~ {ExplosionPower:127}",
+                "summon tnt ~ ~2 ~",
+                "fill ~15 ~15 ~15 ~-15 ~-15 ~-15 obsidian replace fire"
             ],
             "commands_on_entity_hit": [],
             "conditions": {
