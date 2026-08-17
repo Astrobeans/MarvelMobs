@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Astrobeans & GGDub_Gaming"
+    ],
+    "environment": "*",
+    "id": "marvelmobs",
+    "version": "1.0.0",
+    "name": "Marvel Mobs",
+    "description": "A mod for adding in Bosses and Marvel NPCs",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

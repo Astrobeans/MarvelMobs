@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "marvelmobs",
+        "pack_format": 15,
+        "description": "A mod for adding in Bosses and Marvel NPCs",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
