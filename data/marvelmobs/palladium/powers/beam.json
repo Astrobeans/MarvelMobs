@@ -5,24 +5,31 @@
     "icon": "minecraft:wither_skeleton_skull",
     "gui_display_type": "tree",
     "abilities": {
-        "test_dummy": {
-            "type": "palladium:dummy",
-            "icon": "minecraft:ender_eye",
-            "title": "Test",
-            "bar_color": "yellow",
-            "hidden": false,
-            "hidden_in_bar": false,
+        "beam_speacial": {
+            "type": "palladium:energy_beam",
+            "icon": "minecraft:lightning_rod",
+            "title": "Beam man special",
+            "bar_color": "green",
             "list_index": -1,
-            "gui_position": "null",
-            "description": "You lucky human have the powers of beam man!",
+            "gui_position": [0,0],
+            "description": "This is beam mans special move!!",
+            "energy_beam": "example:energy_beam",
+            "damage_type": "null",
+            "damage": 5,
+            "max_distance": 30,
+            "speed": 0.5,
+            "set_on_fire_seconds": 0,
+            "cause_fire": false,
+            "smelt_blocks": false,
+            "commands_on_block_hit": [],
+            "commands_on_entity_hit": [],
             "conditions": {
                 "enabling": [
                     {
-                        "type": "palladium:action",
+                        "type": "palladium:held",
                         "cooldown": 0,
                         "key_type": "key_bind",
-                        "needs_empty_hand": false,
-                        "allow_scrolling_when_crouching": true
+                        "needs_empty_hand": false
                     }
                 ],
                 "unlocking": []
