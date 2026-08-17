@@ -13,15 +13,17 @@
             "list_index": -1,
             "gui_position": [0,0],
             "description": "This is beam mans special move!!",
-            "energy_beam": "example:energy_beam",
+            "energy_beam": "marvelmobs:beam_man",
             "damage_type": "null",
             "damage": 5,
-            "max_distance": 30,
+            "max_distance": 60,
             "speed": 0.5,
             "set_on_fire_seconds": 0,
-            "cause_fire": false,
+            "cause_fire": true,
             "smelt_blocks": false,
-            "commands_on_block_hit": [],
+            "commands_on_block_hit": [
+                "summon tnt"
+            ],
             "commands_on_entity_hit": [],
             "conditions": {
                 "enabling": [
