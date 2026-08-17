@@ -1,0 +1,6 @@
+{
+    "parent":"minecraft:item/generated",
+    "textures": {
+        "layer0": "marvelmobs:item/infin-stone-1"
+    }
+}

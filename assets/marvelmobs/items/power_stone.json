@@ -1,0 +1,15 @@
+{
+    "type": "palladium:default",
+    "max_stack_size": 1,
+    "creative_mode_tab": "minecraft:ingredients",
+    "rarity": "rare",
+    "is_fire_resistant": "true",
+    "tooltip": [
+        "A stone containing all power",
+        {
+            "translate": "item.marvelmobs.power_stone.description",
+            "color": "#8210C4",
+            "underlined": false
+        }
+    ]
+}
