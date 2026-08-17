@@ -8,7 +8,7 @@
         "A stone containing all power",
         {
             "translate": "item.marvelmobs.power_stone.description",
-            "color": "#8210C4",
+            "color": "#AE54E2",
             "underlined": false
         }
     ]
