@@ -10,23 +10,23 @@
             "icon": "minecraft:lightning_rod",
             "title": "Beam man special",
             "bar_color": "green",
-            "list_index": -1,
+            "list_index": 0,
             "gui_position": [0,0],
             "description": "This is beam mans special move!!",
             "energy_beam": "marvelmobs:beam_man",
             "damage_type": "null",
-            "damage": 5,
+            "damage": 0,
             "max_distance": 60,
 
             "set_on_fire_seconds": 0,
-            "cause_fire": true,
+            "cause_fire": false,
             "smelt_blocks": false,
             "commands_on_block_hit": [
-                "summon fireball ~ ~1 ~ {ExplosionPower:127}",
-                "summon tnt ~ ~2 ~",
-                "fill ~15 ~15 ~15 ~-15 ~-15 ~-15 obsidian replace fire"
+                "setblock ~ ~ ~ minecraft:black_concrete_powder"
             ],
-            "commands_on_entity_hit": [],
+            "commands_on_entity_hit": [
+                
+            ],
             "conditions": {
                 "enabling": [
                     {
@@ -34,6 +34,56 @@
                         "cooldown": 0,
                         "key_type": "key_bind",
                         "needs_empty_hand": false
+                    }
+                ],
+                "unlocking": []
+            }
+            
+        },
+        "flying": {
+            "type": "palladium:command",
+            "icon": "minecraft:command_block",
+            "title": "fly",
+            "bar_color": "light_gray",
+            "hidden": false,
+            "hidden_in_bar": false,
+            "list_index": 1,
+            "gui_position": [0,1],
+            "description": "take flight",
+            "first_tick_commands": [],
+            "last_tick_commands": [],
+            "commands": [
+                "execute as @a run tp @a ^ ^ ^5"
+            ],
+            "conditions": {
+                "enabling": [
+                    {                     
+                        "type": "palladium:held",
+                        "cooldown": 0,
+                        "key_type": "right_click",
+                        "needs_empty_hand": false
+                    }
+                     
+                ],
+                "unlocking": []
+            }
+        },
+        "glowing_aura": {
+            "type": "palladium:trail",
+            "icon": "minecraft:blaze_rod",
+            "title": "null",
+            "bar_color": "light_gray",
+            "hidden": false,
+            "hidden_in_bar": false,
+            "list_index": -1,
+            "gui_position": "null",
+            "description": "null",
+            "trail": "marvelmobs:electro_aura",
+            "conditions": {
+                "enabling": [
+                    {
+                        "type": "palladium:ability_enabled",
+                        "ability": "beam_speacial"
                     }
                 ],
                 "unlocking": []
